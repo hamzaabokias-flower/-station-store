@@ -1,0 +1,305 @@
+{
+ "config": [
+  {
+   "id": 1,
+   "data": {
+    "brand": "Flower Station",
+    "tagline": "أزهارك.. عنوان الجمال",
+    "color": "",
+    "logoLight": "images/logo.png",
+    "logoDark": "images/logo.png",
+    "decorTop": "images/decor/hang.webp",
+    "decorSide": "images/decor/corner.webp",
+    "whatsappNumber": "963935273712",
+    "phone": "+963 935 273 712",
+    "email": "",
+    "address": "سوريا - دمشق",
+    "hours": "",
+    "instagramUrl": "https://instagram.com/flowerstation.sy",
+    "facebookUrl": "",
+    "tiktokUrl": "",
+    "announcementOn": false,
+    "announcement": "",
+    "lowStock": 3,
+    "delivery": {
+     "defaultFee": null,
+     "freeOver": 0,
+     "note": "",
+     "cities": [
+      {
+       "name": "دمشق",
+       "fee": null
+      },
+      {
+       "name": "ريف دمشق",
+       "fee": null
+      }
+     ]
+    },
+    "payments": [
+     {
+      "id": "cod",
+      "label": "الدفع عند الاستلام",
+      "note": ""
+     }
+    ],
+    "wraps": [
+     {
+      "name": "تغليف أسود فاخر",
+      "price": 0
+     },
+     {
+      "name": "تغليف وردي ناعم",
+      "price": 0
+     },
+     {
+      "name": "تغليف أبيض",
+      "price": 0
+     }
+    ],
+    "card": {
+     "enabled": true,
+     "fee": 0
+    },
+    "map": {
+     "lat": 33.5138,
+     "lng": 36.2765,
+     "url": ""
+    }
+   }
+  }
+ ],
+ "categories": [
+  {
+   "id": "bouquets",
+   "name_ar": "بوكيهات",
+   "image": "images/u/b_red.webp",
+   "featured": true,
+   "sort": 1,
+   "active": true
+  },
+  {
+   "id": "vases",
+   "name_ar": "مزهريات",
+   "image": "images/u/vase.webp",
+   "featured": true,
+   "sort": 2,
+   "active": true
+  },
+  {
+   "id": "boxes",
+   "name_ar": "صناديق الورد",
+   "image": "images/u/box.webp",
+   "featured": true,
+   "sort": 3,
+   "active": true
+  },
+  {
+   "id": "indoor",
+   "name_ar": "أزهار داخلية",
+   "image": "images/u/plant.webp",
+   "featured": true,
+   "sort": 4,
+   "active": true
+  }
+ ],
+ "products": [
+  {
+   "id": 1,
+   "name_ar": "بوكية ورد أحمر فاخر",
+   "category_id": "bouquets",
+   "description": "بوكية ورد أحمر مميزة تناسب جميع المناسبات مع تغليف فاخر.",
+   "images": [
+    "images/u/b_red.webp"
+   ],
+   "variants": [
+    {
+     "id": 1,
+     "label": "وسط",
+     "price": 49.99,
+     "old_price": null,
+     "stock": null,
+     "sku": "",
+     "sort": 0
+    }
+   ],
+   "featured": true,
+   "wrap": true,
+   "active": true,
+   "sort": 1
+  },
+  {
+   "id": 2,
+   "name_ar": "بوكية ورد وردي",
+   "category_id": "bouquets",
+   "description": "ورد وردي ناعم بلمسة رقيقة، مناسب للتهنئة وأعياد الميلاد.",
+   "images": [
+    "images/u/b_pink.webp"
+   ],
+   "variants": [
+    {
+     "id": 2,
+     "label": "وسط",
+     "price": 44.99,
+     "old_price": 55,
+     "stock": null,
+     "sku": "",
+     "sort": 0
+    },
+    {
+     "id": 3,
+     "label": "كبير",
+     "price": 64.99,
+     "old_price": 75,
+     "stock": null,
+     "sku": "",
+     "sort": 1
+    }
+   ],
+   "featured": true,
+   "wrap": true,
+   "active": true,
+   "sort": 2
+  },
+  {
+   "id": 3,
+   "name_ar": "بوكية ورد أبيض",
+   "category_id": "bouquets",
+   "description": "ورد أبيض أنيق للمناسبات الراقية.",
+   "images": [
+    "images/u/b_white.webp"
+   ],
+   "variants": [
+    {
+     "id": 4,
+     "label": "وسط",
+     "price": 45,
+     "old_price": null,
+     "stock": null,
+     "sku": "",
+     "sort": 0
+    }
+   ],
+   "featured": true,
+   "wrap": true,
+   "active": true,
+   "sort": 3
+  },
+  {
+   "id": 4,
+   "name_ar": "بوكية ورد مشكّل",
+   "category_id": "bouquets",
+   "description": "مزيج من الأبيض والوردي والفوشيا.",
+   "images": [
+    "images/u/b_hot.webp"
+   ],
+   "variants": [
+    {
+     "id": 5,
+     "label": "وسط",
+     "price": 39,
+     "old_price": 48,
+     "stock": null,
+     "sku": "",
+     "sort": 0
+    }
+   ],
+   "featured": true,
+   "wrap": true,
+   "active": true,
+   "sort": 4
+  },
+  {
+   "id": 5,
+   "name_ar": "صندوق ورد وردي",
+   "category_id": "boxes",
+   "description": "صندوق دائري أنيق مليء بالورد.",
+   "images": [
+    "images/u/box.webp"
+   ],
+   "variants": [
+    {
+     "id": 6,
+     "label": "وسط",
+     "price": 55,
+     "old_price": null,
+     "stock": null,
+     "sku": "",
+     "sort": 0
+    }
+   ],
+   "featured": true,
+   "wrap": false,
+   "active": true,
+   "sort": 5
+  },
+  {
+   "id": 6,
+   "name_ar": "مزهرية ورد",
+   "category_id": "vases",
+   "description": "ورد منسّق داخل مزهرية بيضاء.",
+   "images": [
+    "images/u/vase.webp"
+   ],
+   "variants": [
+    {
+     "id": 7,
+     "label": "وسط",
+     "price": 60,
+     "old_price": 70,
+     "stock": null,
+     "sku": "",
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 6
+  },
+  {
+   "id": 7,
+   "name_ar": "نبتة أزهار بيضاء",
+   "category_id": "indoor",
+   "description": "نبتة مزهرة داخلية بحوض أبيض.",
+   "images": [
+    "images/u/plant.webp"
+   ],
+   "variants": [
+    {
+     "id": 8,
+     "label": "وسط",
+     "price": 35,
+     "old_price": null,
+     "stock": null,
+     "sku": "",
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 7
+  }
+ ],
+ "banners": [
+  {
+   "id": 1,
+   "title": "Flower Station",
+   "subtitle": "أزهارك.. عنوان الجمال",
+   "button_text": "تسوّق الآن",
+   "link": "categories.html",
+   "image": "",
+   "sort": 0,
+   "active": true
+  }
+ ],
+ "pages": [
+  {
+   "slug": "about",
+   "title": "من نحن",
+   "body": "Flower Station — متجر ورد في دمشق.\nمنحضّر البوكيهات والمزهريات وصناديق الورد لكل مناسباتك.",
+   "sort": 0
+  }
+ ]
+}
