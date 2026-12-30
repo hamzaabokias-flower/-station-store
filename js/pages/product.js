@@ -41,11 +41,12 @@
     return { pid: p.id, vid: sel.id, qty: qty, wrap: w ? w.value : '', card: c, cardText: c ? $('#ctext').value.trim() : '', note: $('#note').value.trim() };
   }
   function waText() {
-    var o = options(), unit = Number(sel.price) + BZ.extras(o);
-    var t = 'طلب جديد من ' + (C.brand || 'Flower Station') + '\n• ' + p.name_ar + (p.variants.length > 1 ? ' (' + sel.label + ')' : '') + ' × ' + qty + ' = $' + BZ.num(unit * qty);
+    var o = options(), unit = Number(sel.price) > 0 ? Number(sel.price) + BZ.extras(o) : null;
+    var t = 'طلب جديد من ' + (C.brand || 'Flower Station') + '\n• ' + p.name_ar + (p.variants.length > 1 ? ' (' + sel.label + ')' : '') + ' × ' + qty + (unit == null ? '' : ' = $' + BZ.num(unit * qty));
     if (o.wrap) t += '\nالتغليف: ' + o.wrap;
     if (o.card) t += '\nبطاقة: ' + (o.cardText || 'نعم');
     if (o.note) t += '\nملاحظات: ' + o.note;
+    if (unit == null) t += '\nالرجاء إرسال السعر';
     return t + '\n\n' + location.href;
   }
   function gallery() {
@@ -57,10 +58,10 @@
     var s = sel.stock, max = s == null ? 50 : Math.max(1, s);
     if (qty > max) qty = max;
     var unit = Number(sel.price) + BZ.extras(options()), old = Number(sel.old_price) > Number(sel.price) ? Number(sel.old_price) : null;
-    $('#pp').innerHTML = '<div class="pprice">' + BZ.usd(unit) + (old ? '<span class="price old num">$' + BZ.num(old + unit - sel.price) + '</span>' : '') + '</div>';
+    $('#pp').innerHTML = !(Number(sel.price) > 0) ? '<div class="pprice ask">' + BZ.ASK + '</div>' : '<div class="pprice">' + BZ.usd(unit) + (old ? '<span class="price old num">$' + BZ.num(old + unit - sel.price) + '</span>' : '') + '</div>';
     if ($('#sizes')) {
       $('#sizes').innerHTML = p.variants.map(function (y) {
-        return '<button class="opt-btn' + (y.id === sel.id ? ' on' : '') + '" data-v="' + y.id + '"' + (avail(y) ? '' : ' disabled') + '>' + esc(y.label) + ' <small class="num">$' + BZ.num(y.price) + '</small></button>';
+        return '<button class="opt-btn' + (y.id === sel.id ? ' on' : '') + '" data-v="' + y.id + '"' + (avail(y) ? '' : ' disabled') + '>' + esc(y.label) + (Number(y.price) > 0 ? ' <small class="num">$' + BZ.num(y.price) + '</small>' : '') + '</button>';
       }).join('');
       BZ.$$('[data-v]', $('#sizes')).forEach(function (b) { b.onclick = function () { sel = p.variants.find(function (y) { return y.id === +b.dataset.v; }); qty = 1; paint(); }; });
     }

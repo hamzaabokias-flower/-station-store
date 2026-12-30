@@ -16,8 +16,8 @@
   function render() {
     var q = S.q.trim().toLowerCase();
     var r = prods.filter(function (p) { return (!S.cat || p.category_id === S.cat) && (!q || p.name_ar.toLowerCase().indexOf(q) > -1); });
-    if (S.sort === 'asc') r.sort(function (a, b) { return a.minPrice - b.minPrice; });
-    else if (S.sort === 'desc') r.sort(function (a, b) { return b.minPrice - a.minPrice; });
+    if (S.sort === 'asc') r.sort(function (a, b) { return (a.minPrice == null ? 1e12 : a.minPrice) - (b.minPrice == null ? 1e12 : b.minPrice); });
+    else if (S.sort === 'desc') r.sort(function (a, b) { return (b.minPrice || 0) - (a.minPrice || 0); });
     else if (S.sort === 'new') r.sort(function (a, b) { return b.id - a.id; });
     BZ.$('#list').innerHTML = r.length ? '<div class="grid">' + r.map(BZ.card).join('') + '</div>' : BZ.empty('ما في نتائج مطابقة');
     BZ.bindCards(BZ.$('#list'));

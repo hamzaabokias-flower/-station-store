@@ -4,16 +4,16 @@
    "id": 1,
    "data": {
     "brand": "Flower Station",
-    "tagline": "أزهارك.. عنوان الجمال",
+    "tagline": "نحوّل الباقات إلى قصص",
     "color": "",
     "logoLight": "images/logo.png",
     "logoDark": "images/logo.png",
-    "decorTop": "images/decor/hang.webp",
-    "decorSide": "images/decor/corner.webp",
+    "decorTop": "images/decor/hang-v2.webp",
+    "decorSide": "images/decor/corner-v2.webp",
     "whatsappNumber": "963935273712",
-    "phone": "+963 935 273 712",
+    "phone": "+963 933 420 885",
     "email": "",
-    "address": "سوريا - دمشق",
+    "address": "دمشق — فرع داماسكينو مول، وفرع سكي لاند مول",
     "hours": "",
     "instagramUrl": "https://instagram.com/flowerstation.sy",
     "facebookUrl": "",
@@ -62,8 +62,8 @@
      "fee": 0
     },
     "map": {
-     "lat": 33.5138,
-     "lng": 36.2765,
+     "lat": null,
+     "lng": null,
      "url": ""
     }
    }
@@ -72,221 +72,1969 @@
  "categories": [
   {
    "id": "bouquets",
-   "name_ar": "بوكيهات",
-   "image": "images/u/b_red.webp",
+   "name_ar": "باقات الورد",
+   "image": "images/u/fs-09.webp",
    "featured": true,
    "sort": 1,
    "active": true
   },
   {
-   "id": "vases",
-   "name_ar": "مزهريات",
-   "image": "images/u/vase.webp",
+   "id": "chocolate",
+   "name_ar": "بوكسات الورد والشوكولا",
+   "image": "images/u/fs-25.webp",
    "featured": true,
    "sort": 2,
    "active": true
   },
   {
-   "id": "boxes",
-   "name_ar": "صناديق الورد",
-   "image": "images/u/box.webp",
+   "id": "arrangements",
+   "name_ar": "تنسيقات الورد",
+   "image": "images/u/fs-30.webp",
    "featured": true,
    "sort": 3,
    "active": true
   },
   {
-   "id": "indoor",
-   "name_ar": "أزهار داخلية",
-   "image": "images/u/plant.webp",
+   "id": "newborn",
+   "name_ar": "استقبال المواليد",
+   "image": "images/u/fs-39.webp",
    "featured": true,
    "sort": 4,
+   "active": true
+  },
+  {
+   "id": "stands",
+   "name_ar": "ستاندات المناسبات",
+   "image": "images/u/fs-49.webp",
+   "featured": true,
+   "sort": 5,
+   "active": true
+  },
+  {
+   "id": "cars",
+   "name_ar": "زينة سيارات العرس",
+   "image": "images/u/fs-65.webp",
+   "featured": true,
+   "sort": 6,
    "active": true
   }
  ],
  "products": [
   {
    "id": 1,
-   "name_ar": "بوكية ورد أحمر فاخر",
+   "name_ar": "باقة ورد وردي وفوشيا",
    "category_id": "bouquets",
-   "description": "بوكية ورد أحمر مميزة تناسب جميع المناسبات مع تغليف فاخر.",
+   "description": "ورد وردي وأبيض مع أزهار فوشيا بتغليف وردي ناعم.",
    "images": [
-    "images/u/b_red.webp"
+    "images/u/fs-00.webp"
    ],
    "variants": [
     {
      "id": 1,
-     "label": "وسط",
-     "price": 49.99,
+     "label": "حسب الطلب",
+     "price": null,
      "old_price": null,
      "stock": null,
-     "sku": "",
      "sort": 0
     }
    ],
-   "featured": true,
+   "featured": false,
    "wrap": true,
    "active": true,
    "sort": 1
   },
   {
    "id": 2,
-   "name_ar": "بوكية ورد وردي",
+   "name_ar": "باقة ورد بلمسة ليلكية",
    "category_id": "bouquets",
-   "description": "ورد وردي ناعم بلمسة رقيقة، مناسب للتهنئة وأعياد الميلاد.",
+   "description": "ورد بألوان هادئة مع تغليف ليلكي.",
    "images": [
-    "images/u/b_pink.webp"
+    "images/u/fs-01.webp"
    ],
    "variants": [
     {
      "id": 2,
-     "label": "وسط",
-     "price": 44.99,
-     "old_price": 55,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
      "stock": null,
-     "sku": "",
      "sort": 0
-    },
-    {
-     "id": 3,
-     "label": "كبير",
-     "price": 64.99,
-     "old_price": 75,
-     "stock": null,
-     "sku": "",
-     "sort": 1
     }
    ],
-   "featured": true,
+   "featured": false,
    "wrap": true,
    "active": true,
    "sort": 2
   },
   {
    "id": 3,
-   "name_ar": "بوكية ورد أبيض",
+   "name_ar": "باقة ورد أحمر مع أقحوان",
    "category_id": "bouquets",
-   "description": "ورد أبيض أنيق للمناسبات الراقية.",
+   "description": "ورد أحمر وجبسوفيلا وأزهار صفراء بتغليف أسود.",
    "images": [
-    "images/u/b_white.webp"
+    "images/u/fs-02.webp"
    ],
    "variants": [
     {
-     "id": 4,
-     "label": "وسط",
-     "price": 45,
+     "id": 3,
+     "label": "حسب الطلب",
+     "price": null,
      "old_price": null,
      "stock": null,
-     "sku": "",
      "sort": 0
     }
    ],
-   "featured": true,
+   "featured": false,
    "wrap": true,
    "active": true,
    "sort": 3
   },
   {
    "id": 4,
-   "name_ar": "بوكية ورد مشكّل",
+   "name_ar": "باقة ورد أحمر بتغليف وردي",
    "category_id": "bouquets",
-   "description": "مزيج من الأبيض والوردي والفوشيا.",
+   "description": "ورد أحمر مع أوراق خضراء وتغليف وردي.",
    "images": [
-    "images/u/b_hot.webp"
+    "images/u/fs-03.webp"
    ],
    "variants": [
     {
-     "id": 5,
-     "label": "وسط",
-     "price": 39,
-     "old_price": 48,
+     "id": 4,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
      "stock": null,
-     "sku": "",
      "sort": 0
     }
    ],
-   "featured": true,
+   "featured": false,
    "wrap": true,
    "active": true,
    "sort": 4
   },
   {
    "id": 5,
-   "name_ar": "صندوق ورد وردي",
-   "category_id": "boxes",
-   "description": "صندوق دائري أنيق مليء بالورد.",
+   "name_ar": "باقة ورد أحمر بتغليف أسود منقوش",
+   "category_id": "bouquets",
+   "description": "ورد أحمر محاط بالجبسوفيلا وتغليف أسود منقوش.",
    "images": [
-    "images/u/box.webp"
+    "images/u/fs-04.webp"
+   ],
+   "variants": [
+    {
+     "id": 5,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": true,
+   "active": true,
+   "sort": 5
+  },
+  {
+   "id": 6,
+   "name_ar": "باقة ورد أحمر دانتيل",
+   "category_id": "bouquets",
+   "description": "باقة كثيفة من الورد الأحمر مع دانتيل وتغليف أسود.",
+   "images": [
+    "images/u/fs-05.webp"
    ],
    "variants": [
     {
      "id": 6,
-     "label": "وسط",
-     "price": 55,
+     "label": "حسب الطلب",
+     "price": null,
      "old_price": null,
      "stock": null,
-     "sku": "",
+     "sort": 0
+    }
+   ],
+   "featured": true,
+   "wrap": true,
+   "active": true,
+   "sort": 6
+  },
+  {
+   "id": 7,
+   "name_ar": "باقة ورد أبيض وليلكي",
+   "category_id": "bouquets",
+   "description": "ورد أبيض وأزهار ليلكية بتغليف بنفسجي.",
+   "images": [
+    "images/u/fs-06.webp"
+   ],
+   "variants": [
+    {
+     "id": 7,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": true,
+   "active": true,
+   "sort": 7
+  },
+  {
+   "id": 8,
+   "name_ar": "باقة ورد أحمر وأبيض",
+   "category_id": "bouquets",
+   "description": "ورد أحمر مع أزهار بيضاء بتغليف أبيض مخطط.",
+   "images": [
+    "images/u/fs-07.webp"
+   ],
+   "variants": [
+    {
+     "id": 8,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": true,
+   "active": true,
+   "sort": 8
+  },
+  {
+   "id": 9,
+   "name_ar": "باقة ورد زهري مع جبسوفيلا",
+   "category_id": "bouquets",
+   "description": "ورد زهري محاط بالجبسوفيلا وتغليف وردي.",
+   "images": [
+    "images/u/fs-08.webp"
+   ],
+   "variants": [
+    {
+     "id": 9,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": true,
+   "active": true,
+   "sort": 9
+  },
+  {
+   "id": 10,
+   "name_ar": "باقة ورد وردي وأبيض كبيرة",
+   "category_id": "bouquets",
+   "description": "باقة دائرية من الورد الوردي والأبيض.",
+   "images": [
+    "images/u/fs-09.webp"
+   ],
+   "variants": [
+    {
+     "id": 10,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": true,
+   "wrap": true,
+   "active": true,
+   "sort": 10
+  },
+  {
+   "id": 11,
+   "name_ar": "باقة ورد مشكّل بتغليف كرافت",
+   "category_id": "bouquets",
+   "description": "ورد بألوان ناعمة مع تغليف بلون الكرافت.",
+   "images": [
+    "images/u/fs-10.webp"
+   ],
+   "variants": [
+    {
+     "id": 11,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": true,
+   "active": true,
+   "sort": 11
+  },
+  {
+   "id": 12,
+   "name_ar": "باقة دوائر أحمر وأبيض",
+   "category_id": "bouquets",
+   "description": "ورد أبيض وأحمر مرتّب بدوائر مع تغليف مطبّق.",
+   "images": [
+    "images/u/fs-11.webp"
+   ],
+   "variants": [
+    {
+     "id": 12,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": true,
+   "wrap": true,
+   "active": true,
+   "sort": 12
+  },
+  {
+   "id": 13,
+   "name_ar": "باقة ورد جوري خمري",
+   "category_id": "bouquets",
+   "description": "ورد أحمر غامق بتغليف أسود وشريطة حمراء.",
+   "images": [
+    "images/u/fs-12.webp"
+   ],
+   "variants": [
+    {
+     "id": 13,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": true,
+   "active": true,
+   "sort": 13
+  },
+  {
+   "id": 14,
+   "name_ar": "باقة ورد زهري فاتح",
+   "category_id": "bouquets",
+   "description": "ورد زهري فاتح مع جبسوفيلا وتغليف بطبقات.",
+   "images": [
+    "images/u/fs-13.webp"
+   ],
+   "variants": [
+    {
+     "id": 14,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": true,
+   "active": true,
+   "sort": 14
+  },
+  {
+   "id": 15,
+   "name_ar": "باقة ورد أبيض بتغليف ليلكي",
+   "category_id": "bouquets",
+   "description": "ورد أبيض وأزهار ليلكية بتغليف بنفسجي فاتح.",
+   "images": [
+    "images/u/fs-14.webp"
+   ],
+   "variants": [
+    {
+     "id": 15,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": true,
+   "wrap": true,
+   "active": true,
+   "sort": 15
+  },
+  {
+   "id": 16,
+   "name_ar": "باقة ورد أحمر صغيرة",
+   "category_id": "bouquets",
+   "description": "ثلاث وردات حمراء مع أوراق خضراء وتغليف أسود.",
+   "images": [
+    "images/u/fs-18.webp"
+   ],
+   "variants": [
+    {
+     "id": 16,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": true,
+   "active": true,
+   "sort": 16
+  },
+  {
+   "id": 17,
+   "name_ar": "باقة ورد وهدية نقدية",
+   "category_id": "bouquets",
+   "description": "ورد أحمر مع لفائف نقدية بتغليف أسود.",
+   "images": [
+    "images/u/fs-19.webp"
+   ],
+   "variants": [
+    {
+     "id": 17,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": true,
+   "active": true,
+   "sort": 17
+  },
+  {
+   "id": 18,
+   "name_ar": "بوكس قلب ورد وشوكولا",
+   "category_id": "chocolate",
+   "description": "ورد أحمر وحبّات شوكولا داخل بوكس أسود.",
+   "images": [
+    "images/u/fs-20.webp"
+   ],
+   "variants": [
+    {
+     "id": 18,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 18
+  },
+  {
+   "id": 19,
+   "name_ar": "بوكس ورد وهدايا",
+   "category_id": "chocolate",
+   "description": "ورد أحمر وشوكولا وهدايا داخل بوكس دائري. محتوى الهدايا حسب الطلب.",
+   "images": [
+    "images/u/fs-22.webp"
+   ],
+   "variants": [
+    {
+     "id": 19,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 19
+  },
+  {
+   "id": 20,
+   "name_ar": "بوكس ورد أحمر وشوكولا",
+   "category_id": "chocolate",
+   "description": "ورد أحمر وشوكولا داخل بوكس أبيض.",
+   "images": [
+    "images/u/fs-23.webp"
+   ],
+   "variants": [
+    {
+     "id": 20,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 20
+  },
+  {
+   "id": 21,
+   "name_ar": "بوكس الشوكولا الملكي",
+   "category_id": "chocolate",
+   "description": "تشكيلة شوكولا فوق طبقة من الورد الأحمر.",
+   "images": [
+    "images/u/fs-25.webp"
+   ],
+   "variants": [
+    {
+     "id": 21,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
      "sort": 0
     }
    ],
    "featured": true,
    "wrap": false,
    "active": true,
-   "sort": 5
+   "sort": 21
   },
   {
-   "id": 6,
-   "name_ar": "مزهرية ورد",
-   "category_id": "vases",
-   "description": "ورد منسّق داخل مزهرية بيضاء.",
+   "id": 22,
+   "name_ar": "بوكس خطوبة",
+   "category_id": "chocolate",
+   "description": "ورد وشوكولا مع علبة للمحبس أو الطقم.",
    "images": [
-    "images/u/vase.webp"
+    "images/u/fs-26.webp"
    ],
    "variants": [
     {
-     "id": 7,
-     "label": "وسط",
-     "price": 60,
-     "old_price": 70,
-     "stock": null,
-     "sku": "",
-     "sort": 0
-    }
-   ],
-   "featured": false,
-   "wrap": false,
-   "active": true,
-   "sort": 6
-  },
-  {
-   "id": 7,
-   "name_ar": "نبتة أزهار بيضاء",
-   "category_id": "indoor",
-   "description": "نبتة مزهرة داخلية بحوض أبيض.",
-   "images": [
-    "images/u/plant.webp"
-   ],
-   "variants": [
-    {
-     "id": 8,
-     "label": "وسط",
-     "price": 35,
+     "id": 22,
+     "label": "حسب الطلب",
+     "price": null,
      "old_price": null,
      "stock": null,
-     "sku": "",
      "sort": 0
     }
    ],
    "featured": false,
    "wrap": false,
    "active": true,
-   "sort": 7
+   "sort": 22
+  },
+  {
+   "id": 23,
+   "name_ar": "بوكس ورد ونوتيلا",
+   "category_id": "chocolate",
+   "description": "ورد أحمر وشوكولا وعلبة نوتيلا.",
+   "images": [
+    "images/u/fs-27.webp"
+   ],
+   "variants": [
+    {
+     "id": 23,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 23
+  },
+  {
+   "id": 24,
+   "name_ar": "سلة بنفسجية ورد وشوكولا",
+   "category_id": "chocolate",
+   "description": "أزهار زهرية وشوكولا داخل صندوق خشبي بنفسجي.",
+   "images": [
+    "images/u/fs-36.webp"
+   ],
+   "variants": [
+    {
+     "id": 24,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 24
+  },
+  {
+   "id": 25,
+   "name_ar": "سلة ليلكية مع شوكولا",
+   "category_id": "chocolate",
+   "description": "أزهار ليلكية وزهرية مع تشكيلة شوكولا.",
+   "images": [
+    "images/u/fs-37.webp"
+   ],
+   "variants": [
+    {
+     "id": 25,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 25
+  },
+  {
+   "id": 26,
+   "name_ar": "صندوق ورد وتسالي",
+   "category_id": "chocolate",
+   "description": "ورد أحمر وأبيض مع شوكولا وتسالي.",
+   "images": [
+    "images/u/fs-42.webp"
+   ],
+   "variants": [
+    {
+     "id": 26,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 26
+  },
+  {
+   "id": 27,
+   "name_ar": "تنسيق ورد وشوكولا ذهبية",
+   "category_id": "chocolate",
+   "description": "ورد أحمر وأبيض مع حبّات شوكولا ذهبية وزنبق.",
+   "images": [
+    "images/u/fs-43.webp"
+   ],
+   "variants": [
+    {
+     "id": 27,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 27
+  },
+  {
+   "id": 28,
+   "name_ar": "تنسيق على قاعدة كريستال",
+   "category_id": "arrangements",
+   "description": "ورد أحمر وأبيض على قاعدة زجاجية طويلة.",
+   "images": [
+    "images/u/fs-15.webp"
+   ],
+   "variants": [
+    {
+     "id": 28,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 28
+  },
+  {
+   "id": 29,
+   "name_ar": "تنسيق زنبق وورد وردي",
+   "category_id": "arrangements",
+   "description": "زنبق أبيض وورد وردي في فازة طويلة.",
+   "images": [
+    "images/u/fs-16.webp"
+   ],
+   "variants": [
+    {
+     "id": 29,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 29
+  },
+  {
+   "id": 30,
+   "name_ar": "تنسيق فازة فاخر",
+   "category_id": "arrangements",
+   "description": "تنسيق كبير بأزهار ليلكية وبيضاء وريش بامباس.",
+   "images": [
+    "images/u/fs-17.webp"
+   ],
+   "variants": [
+    {
+     "id": 30,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 30
+  },
+  {
+   "id": 31,
+   "name_ar": "صندوق ورد مع هدايا",
+   "category_id": "arrangements",
+   "description": "ورد أحمر وجبسوفيلا مع علب هدايا صغيرة.",
+   "images": [
+    "images/u/fs-21.webp"
+   ],
+   "variants": [
+    {
+     "id": 31,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 31
+  },
+  {
+   "id": 32,
+   "name_ar": "بوكس تخرّج وردي",
+   "category_id": "arrangements",
+   "description": "ورد وأقحوان داخل بوكس وردي مع قبعة تخرّج.",
+   "images": [
+    "images/u/fs-24.webp"
+   ],
+   "variants": [
+    {
+     "id": 32,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 32
+  },
+  {
+   "id": 33,
+   "name_ar": "بوكس ورد أحمر وأقحوان أبيض",
+   "category_id": "arrangements",
+   "description": "تنسيق أخضر مع ورد أحمر داخل بوكس أسود.",
+   "images": [
+    "images/u/fs-28.webp"
+   ],
+   "variants": [
+    {
+     "id": 33,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 33
+  },
+  {
+   "id": 34,
+   "name_ar": "تنسيق طبقات بصندوق أسود",
+   "category_id": "arrangements",
+   "description": "ورد أحمر وأزهار بيضاء على طبقات.",
+   "images": [
+    "images/u/fs-29.webp"
+   ],
+   "variants": [
+    {
+     "id": 34,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 34
+  },
+  {
+   "id": 35,
+   "name_ar": "تنسيق الهلال الأحمر",
+   "category_id": "arrangements",
+   "description": "ورد أحمر على شكل هلال مع ريش بامباس.",
+   "images": [
+    "images/u/fs-30.webp"
+   ],
+   "variants": [
+    {
+     "id": 35,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": true,
+   "wrap": false,
+   "active": true,
+   "sort": 35
+  },
+  {
+   "id": 36,
+   "name_ar": "تنسيق ورد أحمر متدرّج",
+   "category_id": "arrangements",
+   "description": "طبقات من الورد الأحمر داخل بوكس أسود.",
+   "images": [
+    "images/u/fs-31.webp"
+   ],
+   "variants": [
+    {
+     "id": 36,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 36
+  },
+  {
+   "id": 37,
+   "name_ar": "صندوق وردي مع بالونات",
+   "category_id": "arrangements",
+   "description": "أزهار وردية وبيضاء مع بالونات.",
+   "images": [
+    "images/u/fs-32.webp"
+   ],
+   "variants": [
+    {
+     "id": 37,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 37
+  },
+  {
+   "id": 38,
+   "name_ar": "سلة أزهار متموّجة",
+   "category_id": "arrangements",
+   "description": "صفوف من الورد والأقحوان مع أزهار بنفسجية.",
+   "images": [
+    "images/u/fs-33.webp"
+   ],
+   "variants": [
+    {
+     "id": 38,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 38
+  },
+  {
+   "id": 39,
+   "name_ar": "صندوق خشبي مع مراوح",
+   "category_id": "arrangements",
+   "description": "ورد أحمر وأبيض داخل صندوق خشبي مع مراوح زينة.",
+   "images": [
+    "images/u/fs-34.webp"
+   ],
+   "variants": [
+    {
+     "id": 39,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 39
+  },
+  {
+   "id": 40,
+   "name_ar": "صندوق خشبي ورد أحمر",
+   "category_id": "arrangements",
+   "description": "ورد أحمر وأزهار بيضاء في صندوق خشبي بشريطة.",
+   "images": [
+    "images/u/fs-35.webp"
+   ],
+   "variants": [
+    {
+     "id": 40,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 40
+  },
+  {
+   "id": 41,
+   "name_ar": "تنسيق دوائر الأزهار",
+   "category_id": "arrangements",
+   "description": "دوائر من الورد الأحمر والأقحوان مع أوراق خضراء.",
+   "images": [
+    "images/u/fs-40.webp"
+   ],
+   "variants": [
+    {
+     "id": 41,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 41
+  },
+  {
+   "id": 42,
+   "name_ar": "تنسيق ورد أحمر وجبسوفيلا",
+   "category_id": "arrangements",
+   "description": "ورد أحمر وأزهار بيضاء مع خضار منسّق.",
+   "images": [
+    "images/u/fs-41.webp"
+   ],
+   "variants": [
+    {
+     "id": 42,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 42
+  },
+  {
+   "id": 43,
+   "name_ar": "تنسيق دلفينيوم وورد وردي",
+   "category_id": "arrangements",
+   "description": "أزهار ليلكية وسماوية مع ورد وردي.",
+   "images": [
+    "images/u/fs-44.webp"
+   ],
+   "variants": [
+    {
+     "id": 43,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 43
+  },
+  {
+   "id": 44,
+   "name_ar": "تنسيق أحمر وأبيض فاخر",
+   "category_id": "arrangements",
+   "description": "ورد أحمر وزنبق كالا وأقحوان أبيض.",
+   "images": [
+    "images/u/fs-45.webp"
+   ],
+   "variants": [
+    {
+     "id": 44,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 44
+  },
+  {
+   "id": 45,
+   "name_ar": "استقبال مولود — الزرافة",
+   "category_id": "newborn",
+   "description": "بالون زرافة مع أزهار سماوية وبيضاء.",
+   "images": [
+    "images/u/fs-38.webp"
+   ],
+   "variants": [
+    {
+     "id": 45,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 45
+  },
+  {
+   "id": 46,
+   "name_ar": "استقبال مولود — الأمير",
+   "category_id": "newborn",
+   "description": "بالونات وتاج مع أزهار سماوية وبيضاء.",
+   "images": [
+    "images/u/fs-39.webp"
+   ],
+   "variants": [
+    {
+     "id": 46,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 46
+  },
+  {
+   "id": 47,
+   "name_ar": "شجرة الورد العملاقة",
+   "category_id": "stands",
+   "description": "مجسّم ضخم من الورد الأحمر للمناسبات الكبيرة.",
+   "images": [
+    "images/u/fs-tree.webp"
+   ],
+   "variants": [
+    {
+     "id": 47,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": true,
+   "wrap": false,
+   "active": true,
+   "sort": 47
+  },
+  {
+   "id": 48,
+   "name_ar": "ستاند زنبق وأزهار وردية",
+   "category_id": "stands",
+   "description": "ستاند طويل بأزهار وردية وبيضاء.",
+   "images": [
+    "images/u/fs-46.webp"
+   ],
+   "variants": [
+    {
+     "id": 48,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 48
+  },
+  {
+   "id": 49,
+   "name_ar": "ستاند أبيض ووردي",
+   "category_id": "stands",
+   "description": "ستاند بأزهار بيضاء ووردية.",
+   "images": [
+    "images/u/fs-47.webp"
+   ],
+   "variants": [
+    {
+     "id": 49,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 49
+  },
+  {
+   "id": 50,
+   "name_ar": "ستاند ورد أحمر",
+   "category_id": "stands",
+   "description": "ستاند طويل بكرات من الورد الأحمر والأبيض.",
+   "images": [
+    "images/u/fs-48.webp"
+   ],
+   "variants": [
+    {
+     "id": 50,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 50
+  },
+  {
+   "id": 51,
+   "name_ar": "ستاند أحمر وأبيض",
+   "category_id": "stands",
+   "description": "ورد أحمر وأبيض مع أوراق استوائية.",
+   "images": [
+    "images/u/fs-49.webp"
+   ],
+   "variants": [
+    {
+     "id": 51,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 51
+  },
+  {
+   "id": 52,
+   "name_ar": "ستاند ليلكي",
+   "category_id": "stands",
+   "description": "ستاند بأزهار ليلكية وخمرية.",
+   "images": [
+    "images/u/fs-50.webp"
+   ],
+   "variants": [
+    {
+     "id": 52,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 52
+  },
+  {
+   "id": 53,
+   "name_ar": "ستاند بنفسجي وأبيض",
+   "category_id": "stands",
+   "description": "دوائر من الأزهار البنفسجية والبيضاء.",
+   "images": [
+    "images/u/fs-51.webp"
+   ],
+   "variants": [
+    {
+     "id": 53,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 53
+  },
+  {
+   "id": 54,
+   "name_ar": "ستاند مناسبات فاخر",
+   "category_id": "stands",
+   "description": "ستاند كبير متعدّد الطبقات.",
+   "images": [
+    "images/u/fs-52.webp"
+   ],
+   "variants": [
+    {
+     "id": 54,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 54
+  },
+  {
+   "id": 55,
+   "name_ar": "ستاندان أبيض وأحمر",
+   "category_id": "stands",
+   "description": "زوج من الستاندات للافتتاحات والمناسبات.",
+   "images": [
+    "images/u/fs-53.webp"
+   ],
+   "variants": [
+    {
+     "id": 55,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 55
+  },
+  {
+   "id": 56,
+   "name_ar": "مجموعة دلال الورد",
+   "category_id": "stands",
+   "description": "تنسيق ضخم على شكل دلال القهوة من الورد.",
+   "images": [
+    "images/u/fs-54.webp"
+   ],
+   "variants": [
+    {
+     "id": 56,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 56
+  },
+  {
+   "id": 57,
+   "name_ar": "زينة سيارة — ثلاث كرات حمراء",
+   "category_id": "cars",
+   "description": "ثلاث كرات من الورد الأحمر.",
+   "images": [
+    "images/u/fs-55.webp"
+   ],
+   "variants": [
+    {
+     "id": 57,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 57
+  },
+  {
+   "id": 58,
+   "name_ar": "زينة سيارة — أحمر وأبيض",
+   "category_id": "cars",
+   "description": "تنسيق عريض بالأحمر والأبيض.",
+   "images": [
+    "images/u/fs-56.webp"
+   ],
+   "variants": [
+    {
+     "id": 58,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 58
+  },
+  {
+   "id": 59,
+   "name_ar": "زينة سيارة — صف ورد أحمر",
+   "category_id": "cars",
+   "description": "صف من كرات الورد الأحمر على الغطاء.",
+   "images": [
+    "images/u/fs-57.webp"
+   ],
+   "variants": [
+    {
+     "id": 59,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 59
+  },
+  {
+   "id": 60,
+   "name_ar": "زينة سيارة — كرات جوري",
+   "category_id": "cars",
+   "description": "كرات جوري أحمر على الغطاء.",
+   "images": [
+    "images/u/fs-58.webp"
+   ],
+   "variants": [
+    {
+     "id": 60,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 60
+  },
+  {
+   "id": 61,
+   "name_ar": "زينة سيارة — جوري كلاسيك",
+   "category_id": "cars",
+   "description": "ثلاث باقات حمراء لسيارة فاتحة.",
+   "images": [
+    "images/u/fs-59.webp"
+   ],
+   "variants": [
+    {
+     "id": 61,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 61
+  },
+  {
+   "id": 62,
+   "name_ar": "زينة سيارة — ورد أوف وايت وأحمر",
+   "category_id": "cars",
+   "description": "تنسيق مائل بالأوف وايت والأحمر.",
+   "images": [
+    "images/u/fs-60.webp"
+   ],
+   "variants": [
+    {
+     "id": 62,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 62
+  },
+  {
+   "id": 63,
+   "name_ar": "زينة سيارة — دائرة بيضاء",
+   "category_id": "cars",
+   "description": "تنسيق دائري أبيض مع لمسة حمراء.",
+   "images": [
+    "images/u/fs-61.webp"
+   ],
+   "variants": [
+    {
+     "id": 63,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 63
+  },
+  {
+   "id": 64,
+   "name_ar": "زينة سيارة — قلب أحمر",
+   "category_id": "cars",
+   "description": "قلب مفرّغ من الورد الأحمر.",
+   "images": [
+    "images/u/fs-62.webp"
+   ],
+   "variants": [
+    {
+     "id": 64,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 64
+  },
+  {
+   "id": 65,
+   "name_ar": "زينة سيارة — قلب أبيض",
+   "category_id": "cars",
+   "description": "قلب مفرّغ من الأزهار البيضاء.",
+   "images": [
+    "images/u/fs-63.webp"
+   ],
+   "variants": [
+    {
+     "id": 65,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 65
+  },
+  {
+   "id": 66,
+   "name_ar": "زينة سيارة — قلوب بيضاء",
+   "category_id": "cars",
+   "description": "قلب أبيض كبير مع قلوب صغيرة.",
+   "images": [
+    "images/u/fs-64.webp"
+   ],
+   "variants": [
+    {
+     "id": 66,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 66
+  },
+  {
+   "id": 67,
+   "name_ar": "زينة سيارة — قلب جوري ممتلئ",
+   "category_id": "cars",
+   "description": "قلب كبير ممتلئ بالورد الأحمر.",
+   "images": [
+    "images/u/fs-65.webp"
+   ],
+   "variants": [
+    {
+     "id": 67,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": true,
+   "wrap": false,
+   "active": true,
+   "sort": 67
+  },
+  {
+   "id": 68,
+   "name_ar": "زينة سيارة — قلب أحمر بإطار",
+   "category_id": "cars",
+   "description": "قلب أحمر بإطار من الأزهار الصغيرة.",
+   "images": [
+    "images/u/fs-66.webp"
+   ],
+   "variants": [
+    {
+     "id": 68,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 68
+  },
+  {
+   "id": 69,
+   "name_ar": "زينة سيارة — قلب أبيض وأحمر",
+   "category_id": "cars",
+   "description": "قلب أبيض بإطار أحمر.",
+   "images": [
+    "images/u/fs-67.webp"
+   ],
+   "variants": [
+    {
+     "id": 69,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 69
+  },
+  {
+   "id": 70,
+   "name_ar": "زينة سيارة — دائرتان",
+   "category_id": "cars",
+   "description": "دائرة كبيرة مع باقة جانبية.",
+   "images": [
+    "images/u/fs-68.webp"
+   ],
+   "variants": [
+    {
+     "id": 70,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 70
+  },
+  {
+   "id": 71,
+   "name_ar": "زينة سيارة — حروف العروسين",
+   "category_id": "cars",
+   "description": "حروف من الأزهار مع كرات حمراء. الحروف حسب الطلب.",
+   "images": [
+    "images/u/fs-69.webp"
+   ],
+   "variants": [
+    {
+     "id": 71,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 71
+  },
+  {
+   "id": 72,
+   "name_ar": "زينة سيارة — دائرة جوري",
+   "category_id": "cars",
+   "description": "دائرة كبيرة من الورد الأحمر.",
+   "images": [
+    "images/u/fs-70.webp"
+   ],
+   "variants": [
+    {
+     "id": 72,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 72
+  },
+  {
+   "id": 73,
+   "name_ar": "زينة سيارة — ثلاثية ملكية",
+   "category_id": "cars",
+   "description": "ثلاثة تنسيقات حمراء على الغطاء.",
+   "images": [
+    "images/u/fs-71.webp"
+   ],
+   "variants": [
+    {
+     "id": 73,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 73
+  },
+  {
+   "id": 74,
+   "name_ar": "زينة سيارة — خطوط حمراء وبيضاء",
+   "category_id": "cars",
+   "description": "تنسيق مخطط بالأحمر والأبيض.",
+   "images": [
+    "images/u/fs-72.webp"
+   ],
+   "variants": [
+    {
+     "id": 74,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 74
+  },
+  {
+   "id": 75,
+   "name_ar": "زينة سيارة — انسياب أبيض وأحمر",
+   "category_id": "cars",
+   "description": "تنسيق منساب بالورد الأحمر والأزهار البيضاء.",
+   "images": [
+    "images/u/fs-73.webp"
+   ],
+   "variants": [
+    {
+     "id": 75,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 75
+  },
+  {
+   "id": 76,
+   "name_ar": "زينة سيارة — مع شريط سقف",
+   "category_id": "cars",
+   "description": "زينة للغطاء مع ورد على السقف.",
+   "images": [
+    "images/u/fs-74.webp"
+   ],
+   "variants": [
+    {
+     "id": 76,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 76
+  },
+  {
+   "id": 77,
+   "name_ar": "زينة سيارة — مع تول",
+   "category_id": "cars",
+   "description": "ورد أحمر وأبيض مع تول.",
+   "images": [
+    "images/u/fs-75.webp"
+   ],
+   "variants": [
+    {
+     "id": 77,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 77
+  },
+  {
+   "id": 78,
+   "name_ar": "زينة سيارة — باقة جانبية",
+   "category_id": "cars",
+   "description": "باقة جانبية بالأحمر والأبيض.",
+   "images": [
+    "images/u/fs-76.webp"
+   ],
+   "variants": [
+    {
+     "id": 78,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 78
+  },
+  {
+   "id": 79,
+   "name_ar": "زينة سيارة — صفوف متناوبة",
+   "category_id": "cars",
+   "description": "صفوف من الأحمر والأبيض.",
+   "images": [
+    "images/u/fs-77.webp"
+   ],
+   "variants": [
+    {
+     "id": 79,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 79
+  },
+  {
+   "id": 80,
+   "name_ar": "زينة سيارة — تاج الأزهار",
+   "category_id": "cars",
+   "description": "تنسيق مرتفع بالأحمر والأبيض مع خضار.",
+   "images": [
+    "images/u/fs-78.webp"
+   ],
+   "variants": [
+    {
+     "id": 80,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 80
+  },
+  {
+   "id": 81,
+   "name_ar": "زينة سيارة — ذهبي هادئ",
+   "category_id": "cars",
+   "description": "أزهار بلون الكريم مع لمسة خمرية.",
+   "images": [
+    "images/u/fs-79.webp"
+   ],
+   "variants": [
+    {
+     "id": 81,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 81
+  },
+  {
+   "id": 82,
+   "name_ar": "زينة سيارة — قوس أحمر وأبيض",
+   "category_id": "cars",
+   "description": "تنسيق للغطاء مع ورد على الأبواب.",
+   "images": [
+    "images/u/fs-80.webp"
+   ],
+   "variants": [
+    {
+     "id": 82,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 82
+  },
+  {
+   "id": 83,
+   "name_ar": "زينة سيارة — أبيض أنيق",
+   "category_id": "cars",
+   "description": "تنسيق أبيض مع أوراق خضراء.",
+   "images": [
+    "images/u/fs-81.webp"
+   ],
+   "variants": [
+    {
+     "id": 83,
+     "label": "حسب الطلب",
+     "price": null,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ],
+   "featured": false,
+   "wrap": false,
+   "active": true,
+   "sort": 83
   }
  ],
  "banners": [
   {
    "id": 1,
    "title": "Flower Station",
-   "subtitle": "أزهارك.. عنوان الجمال",
+   "subtitle": "بين أنفاس الورد وعبير الزهر.. نصنع لحظاتكم الأجمل",
    "button_text": "تسوّق الآن",
    "link": "categories.html",
    "image": "",
@@ -298,7 +2046,7 @@
   {
    "slug": "about",
    "title": "من نحن",
-   "body": "Flower Station — متجر ورد في دمشق.\nمنحضّر البوكيهات والمزهريات وصناديق الورد لكل مناسباتك.",
+   "body": "بين أنفاس الورد وعبير الزهر نصنع لحظاتكم الأجمل\nنحول الباقات إلى قصص\nوكل وردة هنا تحكي مشاعر لا تنسى\n\nفلور ستيشن بفرعيه داماسكينو و سكي لاند\nمعكم في كل مناسباتكم\n\nلؤي نضر",
    "sort": 0
   }
  ]

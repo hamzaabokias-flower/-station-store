@@ -72,7 +72,7 @@
       '<a href="product.html?id=' + p.id + '" class="pcard__img">' + BZ.thumb(p) + '</a>' +
       '<div class="pcard__body">' +
         '<a href="product.html?id=' + p.id + '" class="pcard__name">' + esc(p.name_ar) + '</a>' +
-        '<div class="pcard__price">' + (p.variants.length > 1 ? '<small>من</small>' : '') + BZ.usd(p.minPrice) + (p.minOld ? '<span class="price old num">$' + BZ.num(p.minOld) + '</span>' : '') + '</div>' +
+        '<div class="pcard__price">' + (p.minPrice == null ? '<span class="price ask">' + BZ.ASK + '</span>' : (p.variants.length > 1 ? '<small>من</small>' : '') + BZ.usd(p.minPrice)) + (p.minOld ? '<span class="price old num">$' + BZ.num(p.minOld) + '</span>' : '') + '</div>' +
         (p.inStock ? '<a class="btn btn-primary btn-sm" href="product.html?id=' + p.id + '">' + I('cart') + 'اطلب الآن</a>' : '<span class="btn btn-ghost btn-sm" aria-disabled="true">غير متوفر</span>') +
       '</div></article>';
   };
@@ -187,7 +187,7 @@
       if (!all) { try { all = await BZ.products.list(); } catch (e) { all = []; } }
       var r = all.filter(function (p) { return (p.name_ar + ' ' + (p.category ? p.category.name_ar : '')).toLowerCase().indexOf(q) > -1; }).slice(0, 8);
       box.innerHTML = r.length ? r.map(function (p) {
-        return '<a class="sr-item" href="product.html?id=' + p.id + '"><span class="thumb">' + BZ.thumb(p) + '</span><span><b>' + esc(p.name_ar) + '</b><br><small>من ' + BZ.usdText(p.minPrice) + '</small></span></a>';
+        return '<a class="sr-item" href="product.html?id=' + p.id + '"><span class="thumb">' + BZ.thumb(p) + '</span><span><b>' + esc(p.name_ar) + '</b><br><small>' + (p.minPrice == null ? BZ.ASK : 'من ' + BZ.usdText(p.minPrice)) + '</small></span></a>';
       }).join('') : '<p class="empty">ما لقينا نتائج</p>';
     }, 250);
   }

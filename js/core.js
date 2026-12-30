@@ -10,6 +10,7 @@
   BZ.num = function (n) { n = Number(n) || 0; return (Math.round(n * 100) / 100).toString(); };
   BZ.usd = function (n) { return '<span class="price num">$' + BZ.num(n) + '</span>'; };
   BZ.usdText = function (n) { return '$' + BZ.num(n); };
+  BZ.ASK = 'السعر عند الطلب';
   BZ.safeUrl = function (u) { u = String(u || ''); return /^(https?:\/\/|\/|[a-z0-9_\-./]+$)/i.test(u) ? u : ''; };
   BZ.qs = function (k) { return new URLSearchParams(location.search).get(k); };
   BZ.$ = function (s, r) { return (r || document).querySelector(s); };
@@ -100,11 +101,11 @@
     },
     derive: function (p) {
       var vs = p.variants;
-      var cheapest = vs.slice().sort(function (a, b) { return a.price - b.price; })[0];
-      p.minPrice = cheapest ? Number(cheapest.price) : 0;
+      var cheapest = vs.filter(function (v) { return Number(v.price) > 0; }).sort(function (a, b) { return a.price - b.price; })[0];
+      p.minPrice = cheapest ? Number(cheapest.price) : null; // null = السعر عند الطلب
       p.minOld = cheapest && Number(cheapest.old_price) > p.minPrice ? Number(cheapest.old_price) : null;
-      p.onSale = vs.some(function (v) { return Number(v.old_price) > Number(v.price); });
-      p.salePct = Math.max.apply(null, [0].concat(vs.map(function (v) { return Number(v.old_price) > Number(v.price) ? Math.round((1 - v.price / v.old_price) * 100) : 0; })));
+      p.onSale = vs.some(function (v) { return Number(v.price) > 0 && Number(v.old_price) > Number(v.price); });
+      p.salePct = Math.max.apply(null, [0].concat(vs.map(function (v) { return Number(v.price) > 0 && Number(v.old_price) > Number(v.price) ? Math.round((1 - v.price / v.old_price) * 100) : 0; })));
       p.inStock = vs.some(function (v) { return v.stock == null || v.stock > 0; });
       p.sizes = vs.map(function (v) { return v.label; });
       return p;

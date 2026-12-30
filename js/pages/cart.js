@@ -16,11 +16,12 @@
       var max = vr.stock == null ? 50 : Math.max(0, vr.stock - used);
       var known = (C.wraps || []).some(function (w) { return w.name === i.wrap; });
       var item = Object.assign({}, i, { wrap: known ? i.wrap : '', card: i.card && !!(C.card && C.card.enabled) });
-      rows.push({ i: item, p: p, v: vr, qty: Math.min(i.qty, max), max: max, unit: Number(vr.price) + BZ.extras(item) });
+      rows.push({ i: item, p: p, v: vr, qty: Math.min(i.qty, max), max: max, unit: Number(vr.price) > 0 ? Number(vr.price) + BZ.extras(item) : null });
     });
     drop.forEach(function (k) { BZ.cart.remove(k); });
   }
-  function subtotal() { return rows.reduce(function (a, r) { return a + r.unit * r.qty; }, 0); }
+  function subtotal() { return rows.reduce(function (a, r) { return a + (r.unit || 0) * r.qty; }, 0); }
+  function unpriced() { return rows.some(function (r) { return r.unit == null; }); }
   // null = الرسوم بتتحدد عالواتساب
   function feeFor(city, sub) {
     if (D.freeOver > 0 && sub >= D.freeOver) return 0;
@@ -35,13 +36,14 @@
     return rows.map(function (r, n) {
       return '<div class="line"><a class="thumb" href="product.html?id=' + r.p.id + '">' + BZ.thumb(r.p) + '</a>' +
         '<div><a class="line__name" href="product.html?id=' + r.p.id + '">' + esc(r.p.name_ar) + '</a>' +
-        '<div class="line__meta">' + (r.p.variants.length > 1 ? [r.v.label] : []).concat(opts(r.i)).map(esc).join(' · ') + '</div>' + BZ.usd(r.unit) +
+        '<div class="line__meta">' + (r.p.variants.length > 1 ? [r.v.label] : []).concat(opts(r.i)).map(esc).join(' · ') + '</div>' + (r.unit == null ? '<span class="price ask">' + BZ.ASK + '</span>' : BZ.usd(r.unit)) +
         (r.max <= 0 ? '<div class="notice err">نفدت الكمية</div>' : r.i.qty > r.max ? '<div class="notice info">الكمية المتاحة ' + r.max + ' فقط</div>' : '') + '</div>' +
         '<div class="line__end"><button class="icon-btn" data-rm="' + n + '" aria-label="حذف">' + I('trash') + '</button><div class="qty"><button data-q="' + n + '" data-d="-1" aria-label="إنقاص">−</button><span class="num">' + r.qty + '</span><button data-q="' + n + '" data-d="1" aria-label="زيادة">+</button></div></div></div>';
     }).join('');
   }
   function totals() {
     var sub = subtotal(), city = BZ.$('#city') ? BZ.$('#city').value : '', ship = city ? feeFor(city, sub) : null;
+    if (unpriced()) { BZ.$('#sum').innerHTML = '<div class="notice info">السعر النهائي بيتأكد معك عالواتساب</div>'; return; }
     BZ.$('#sum').innerHTML = '<div class="sum__row"><span>المجموع</span>' + BZ.usd(sub) + '</div>' +
       '<div class="sum__row"><span>التوصيل</span><span>' + (!city && cities.length ? 'حسب المدينة' : ship == null ? 'يُحدَّد عالواتساب' : ship === 0 ? 'مجاني' : BZ.usd(ship)) + '</span></div>' +
       '<div class="sum__row total"><span>المجموع الكلي' + (ship == null ? ' <small>(بدون التوصيل)</small>' : '') + '</span>' + BZ.usd(sub + (ship || 0)) + '</div>';
@@ -92,12 +94,15 @@
     var sub = subtotal(), ship = feeFor(val('city'), sub), pay = BZ.$('input[name=pay]:checked');
     var t = 'طلب جديد من ' + (C.brand || 'Flower Station') + '\n';
     rows.forEach(function (r) {
-      t += '• ' + r.p.name_ar + (r.p.variants.length > 1 ? ' (' + r.v.label + ')' : '') + ' × ' + r.qty + ' = $' + BZ.num(r.unit * r.qty) + '\n';
+      t += '• ' + r.p.name_ar + (r.p.variants.length > 1 ? ' (' + r.v.label + ')' : '') + ' × ' + r.qty + (r.unit == null ? '' : ' = $' + BZ.num(r.unit * r.qty)) + '\n';
       opts(r.i).forEach(function (o) { t += '   - ' + o + '\n'; });
     });
-    t += '\nالمجموع: $' + BZ.num(sub);
-    t += '\nالتوصيل: ' + (ship == null ? 'يُحدَّد لاحقاً' : ship ? '$' + BZ.num(ship) : 'مجاني');
-    t += '\nالإجمالي: $' + BZ.num(sub + (ship || 0)) + (ship == null ? ' (بدون التوصيل)' : '');
+    if (unpriced()) t += '\nالرجاء إرسال السعر الإجمالي';
+    else {
+      t += '\nالمجموع: $' + BZ.num(sub);
+      t += '\nالتوصيل: ' + (ship == null ? 'يُحدَّد لاحقاً' : ship ? '$' + BZ.num(ship) : 'مجاني');
+      t += '\nالإجمالي: $' + BZ.num(sub + (ship || 0)) + (ship == null ? ' (بدون التوصيل)' : '');
+    }
     t += '\n\nالاسم: ' + val('name') + '\nالهاتف: ' + val('phone') + (val('city') ? '\nالمدينة: ' + val('city') : '') + '\nالعنوان: ' + val('addr');
     if (pay) t += '\nالدفع: ' + pay.value;
     if (val('notes')) t += '\nملاحظات: ' + val('notes');

@@ -8,7 +8,8 @@
   var mapSrc = m.lat && m.lng ? 'https://maps.google.com/maps?q=' + encodeURIComponent(m.lat + ',' + m.lng) + '&z=13&output=embed' : '';
   v.innerHTML = BZ.head('تواصل معنا', 'نحن دائماً هنا لخدمتكم') +
     '<div class="info-cards">' +
-      card('wa', 'واتساب', C.phone || (wa ? '+' + wa : ''), wa ? 'https://wa.me/' + wa : '', true) +
+      card('wa', 'واتساب', wa ? '+' + wa : '', wa ? 'https://wa.me/' + wa : '', true) +
+      card('wa', 'هاتف', C.phone, C.phone ? 'tel:+' + BZ.digits(C.phone) : '', true) +
       card('ig', 'انستغرام', ig ? '@' + ig.replace(/\/+$/, '').split('/').pop() : '', ig, true) +
       card('pin', 'موقعنا', C.address, BZ.safeUrlFull(m.url)) +
       card('mail', 'البريد', C.email, C.email ? 'mailto:' + C.email : '', true) +

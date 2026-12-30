@@ -257,3 +257,11 @@ a.fl:hover { color: var(--primary-strong); }
 @media (min-width: 1050px) { .wa-float { bottom: 22px; } }
 .toast { position: fixed; inset-inline: 0; bottom: 90px; margin: auto; width: fit-content; max-width: 90vw; background: var(--text); color: var(--bg); padding: 10px 20px; border-radius: 999px; font-weight: 700; z-index: 90; opacity: 0; pointer-events: none; transition: opacity .25s; }
 .toast.show { opacity: 1; }
+
+/* صور المنتجات طولية */
+.pcard__img { aspect-ratio: 3 / 4; }
+.gallery__main { aspect-ratio: 3 / 4; max-width: 460px; margin-inline: auto; background: var(--surface-2); }
+.gallery__main img { object-fit: contain; }
+.price.ask, .pprice.ask { font-size: .95rem; }
+@media (min-width: 760px) { .cats { grid-template-columns: repeat(3, 1fr); } }
+.contact > :only-child { grid-column: 1 / -1; width: 100%; max-width: 640px; margin-inline: auto; }
